@@ -108,9 +108,9 @@ a:hover{
 
 /* Container hides the images that overflow the viewport */
 .slider-container {
-  width: 70%;
-  max-width: 800px;
-  height: 750px;
+  width: 100%;
+  max-width: 600px;
+  height: 500px;
   margin: 0 auto;
   overflow: hidden; /* Hides horizontal scrollbar */
   margin-top: 50px;
@@ -125,7 +125,7 @@ a:hover{
 
 /* Forces each image to take up exactly 100% of the container's width */
 .slider-images img {
-  width: 100%;
+  /*width: 100%;*/
   object-fit: cover;
 }
 
