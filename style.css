@@ -59,6 +59,10 @@ a{
 a:hover{
 	color:darkgrey;
 }
+h1{
+	color: white;
+	text-align: center;
+}
 
 
 .circle{
@@ -88,6 +92,16 @@ a:hover{
 	height: auto;
 	flex-wrap: wrap;
 }
+
+.upperBox{
+	display: flex;
+	justify-content: center;
+	width: auto;
+	height: auto;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
 #topBtn{
 	width: 100px;
 	height: 40px;
@@ -141,6 +155,9 @@ a:hover{
 	height: auto;
 	margin: 20px;
 }
+.postBlock:hover{
+	autoplay
+}
 
 .breakBox {
 	height: auto;
@@ -148,4 +165,13 @@ a:hover{
   background-color: #1F0218;
   margin-top: 10px;
 
+}
+
+.aboutBox {
+	width: 30%;
+	height: auto;
+	padding: 5px;
+	flex-direction: column;
+	color: white;
+	font-size: 24pt;
 }
